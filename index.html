@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>person</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="stage3d">
+  <div id="bubble3d"><span id="bubbleText"></span></div>
+  <button id="talkBtn">&#9654; talk to me</button>
+  <div id="options3d"></div>
+
+  <!-- video overlay for the "examine head" moment -->
+  <div id="videoOverlay">
+    <img id="headVideo" src="assets/head-contents.gif" alt="head contents">
+    <div id="videoFallback">couldn&rsquo;t load head-contents.gif &mdash; check that the file is in the assets folder</div>
+    <button id="videoClose">&times; close</button>
+  </div>
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/three@0.128.0/build/three.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/three@0.128.0/examples/js/loaders/GLTFLoader.js"></script>
+<script src="dialogue.js"></script>
+<script src="main.js"></script>
+</body>
+</html>
